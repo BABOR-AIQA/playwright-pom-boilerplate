@@ -37,3 +37,7 @@ npm run report
 - Multi-browser config (Chromium, Firefox, WebKit)
 - HTML reporter
 - Sample login & dashboard tests using POM
+
+## Author
+
+[BABOR-AIQA](https://github.com/BABOR-AIQA)
